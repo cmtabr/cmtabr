@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Caio&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Go%20%E2%80%A2%20TypeScript%20%E2%80%A2%20Python%20%E2%80%A2%20GCP&descAlignY=58&descSize=16" alt="header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Caio%20Martins&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer&descAlignY=58&descSize=16" alt="header" width="100%"/>
 
 <a href="https://github.com/cmtabr">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=Go+%7C+TypeScript+%7C+Python;Cloud+infrastructure+on+GCP;Always+learning" alt="Typing SVG" />
@@ -8,7 +8,6 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=cmtabr&label=Profile%20views&color=2c5364&style=flat)
 ![Followers](https://img.shields.io/github/followers/cmtabr?label=Followers&style=flat&color=2c5364)
-![Hireable](https://img.shields.io/badge/Open%20to%20work-yes-2c5364?style=flat)
 
 </div>
 
@@ -30,9 +29,6 @@
 <img src="https://skillicons.dev/icons?i=go,ts,py,gcp,docker,git&theme=dark" alt="skills" />
 
 </div>
-
-**Languages:** Go · TypeScript · Python  
-**Cloud:** Google Cloud Platform (GCP)
 
 ## GitHub Stats
 
