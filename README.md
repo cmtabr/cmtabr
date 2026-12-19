@@ -27,7 +27,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=go,ts,python,gcp,docker,kubernetes,linux,bash,git,github,vscode&theme=dark" alt="skills" />
+<img src="https://skillicons.dev/icons?i=go,ts,py,gcp,docker,git&theme=dark" alt="skills" />
 
 </div>
 
